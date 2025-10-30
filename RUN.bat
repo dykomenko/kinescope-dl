@@ -1,0 +1,1 @@
+python kinescope-dl.py -r "https://instarding-school.com/course/11086/305832#1" https://kinescope.io/embed/5DxXZ2AdAW7Cj4hFR7Lixi 1.mp4 --mp4decrypt-path C:\Portable\ffmpeg\mp4decrypt\bin\mp4decrypt.exe --ffmpeg-path C:\Portable\ffmpeg\ffmpeg.exe
